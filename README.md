@@ -1,0 +1,1 @@
+Hi, Minh la Nguyen Thuy Trang, sinh vien cua khoa 27 tai PNV.
